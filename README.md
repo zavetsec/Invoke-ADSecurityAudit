@@ -5,6 +5,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![RSAT Only](https://img.shields.io/badge/requires-RSAT%20only-brightgreen)
 ![Read Only](https://img.shields.io/badge/AD%20access-read--only-important)
+[![lint](https://github.com/zavetsec/Invoke-ADSecurityAudit/actions/workflows/lint.yml/badge.svg)](https://github.com/zavetsec/Invoke-ADSecurityAudit/actions/workflows/lint.yml)
 
 > **Fast, safe, read-only Active Directory security assessment — no infrastructure required.**
 
