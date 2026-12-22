@@ -23,11 +23,11 @@ Single-file PowerShell script. Run it on a domain-joined machine and get a struc
 
 | | This tool | BloodHound | PingCastle |
 |---|---|---|---|
-| Setup required | ❌ RSAT only | ✅ Neo4j + agent | ✅ Install |
-| Read-only | ✅ | ❌ | ✅ |
+| Setup required | ❌ RSAT only | ✅ Database server + collector | ❌ Portable EXE |
+| Read-only | ✅ | ✅ | ✅ |
 | Offline report | ✅ Single HTML | ❌ | ✅ |
-| MITRE ATT&CK mapping | ✅ | ✅ | ❌ |
-| GPO settings analysis | ✅ | ❌ | ❌ |
+| MITRE ATT&CK mapping | ✅ | ✅ | ✅ |
+| GPO settings analysis | ✅ | ❌ | ✅ |
 | Lite mode for large domains | ✅ | ❌ | ❌ |
 
 > These tools serve different purposes. BloodHound excels at attack path enumeration and graph-based analysis. This script is optimised for fast, point-in-time misconfiguration checks — no setup, runs in minutes, useful during IR or routine audits.
